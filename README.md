@@ -12,7 +12,6 @@ Desarrollador de herramientas y utilidades para iOS y Android.
 - Telegram: [t.me/projectbnxyung7](https://t.me/projectbnxyung7)
 - Discord: [discord.gg/projectbnxyung7](https://discord.gg/projectbnxyung7)
 - YouTube: [@bnxyung7](https://www.youtube.com/@bnxyung7)
-- WhatsApp: [wa.me/+18096351533](https://wa.me/+18096351533)
 
 ## Contacto
 
