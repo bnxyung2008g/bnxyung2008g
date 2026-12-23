@@ -13,7 +13,3 @@ Desarrollador de herramientas y utilidades para iOS y Android.
 - Discord: [discord.gg/projectbnxyung7](https://discord.gg/projectbnxyung7)
 - YouTube: [@bnxyung7](https://www.youtube.com/@bnxyung7)
 
-## Contacto
-
-- GitHub: [@bnxyung2008g](https://github.com/bnxyung2008g)
-- Correo: jaykonjustin@gmail.com
